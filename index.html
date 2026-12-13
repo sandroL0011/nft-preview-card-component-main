@@ -2,32 +2,33 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preview the Equilibrium #3429 NFT.">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
   <title>Frontend Mentor | NFT preview card component</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
+<img src="images/image-equilibrium.jpg" height="604" width="604"/>
 <body>
+  <main class="page">
+    <section class="nft-card" aria-labelledby="nft-title">
+      <a class="artwork" href="#nft-title" aria-label="View Equilibrium #3429">
+        <img class="artwork-image" src="./images/image-equilibrium.jpg" alt="Abstract geometric artwork in blue and turquoise">
+        <span class="artwork-overlay" aria-hidden="true"><img src="./images/icon-view.svg" alt=""></span>
+      </a>
+      <div class="card-content">
+        <h1 id="nft-title"><a href="#nft-title">Equilibrium #3429</a></h1>
+        <p class="description">Our Equilibrium collection promotes balance and calm.</p>
+        <div class="details">
+          <p class="price"><img src="./images/icon-ethereum.svg" alt=""><span>0.041 ETH</span></p>
+          <p class="time"><img src="./images/icon-clock.svg" alt=""><span>3 days left</span></p>
+        </div>
+        <div class="creator">
+          <img class="creator-avatar" src="./images/image-avatar.png" alt="">
+          <p>Creation of <a href="#creator">Jules Wyvern</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  Equilibrium #3429
-
-  Our Equilibrium collection promotes balance and calm.
-
-  0.041 ETH
-  3 days left
-  
-  Creation of Jules Wyvern
-
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
 </body>
 </html>
